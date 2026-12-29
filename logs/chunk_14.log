@@ -1,0 +1,2 @@
+POWERFUL mask=14 indices=2,3,4 S=32
+RESULT N=22 chunk=14/16 subsets_chunk=262144 stage1=138724 stage1b=85143 prime_reject=27271 perfect_power=0 rho=57913 powerful=1 time=214.8s

@@ -1,0 +1,7 @@
+POWERFUL mask=7 indices=1,2,3 S=9
+POWERFUL mask=39 indices=1,2,3,6 S=729
+POWERFUL mask=199 indices=1,2,3,7,8 S=45369
+POWERFUL mask=295 indices=1,2,3,6,9 S=363609
+POWERFUL mask=743 indices=1,2,3,6,7,8,10 S=3674889
+POWERFUL mask=32711 indices=1,2,3,7,8,9,10,11,12,13,14,15 S=1401602635449
+RESULT N=22 chunk=7/16 subsets_chunk=262144 stage1=71191 stage1b=43690 prime_reject=14179 perfect_power=1 rho=29522 powerful=6 time=135.3s

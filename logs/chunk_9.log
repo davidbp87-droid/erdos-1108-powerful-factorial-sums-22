@@ -1,0 +1,4 @@
+POWERFUL mask=9 indices=1,4 S=25
+POWERFUL mask=249 indices=1,4,5,6,7,8 S=46225
+POWERFUL mask=393 indices=1,4,8,9 S=403225
+RESULT N=22 chunk=9/16 subsets_chunk=262144 stage1=24409 stage1b=14874 prime_reject=4972 perfect_power=0 rho=9913 powerful=3 time=59.4s

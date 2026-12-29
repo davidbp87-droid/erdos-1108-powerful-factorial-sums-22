@@ -1,0 +1,28 @@
+# Powerful nonempty subset sums of {1!,...,22!}: exactly 26 (including 1).
+# Exhaustive census 2026-12-29; see README.md. Format: indices=... S=...
+indices=1 S=1
+indices=2,3 S=8
+indices=1,2,3 S=9
+indices=1,4 S=25
+indices=1,2,4 S=27
+indices=2,3,4 S=32
+indices=1,5 S=121
+indices=2,3,5 S=128
+indices=4,5 S=144
+indices=1,2,3,6 S=729
+indices=1,5,6 S=841
+indices=4,5,6 S=864
+indices=1,7 S=5041
+indices=4,5,7 S=5184
+indices=2,3,8 S=40328
+indices=1,2,4,6,8 S=41067
+indices=1,2,3,7,8 S=45369
+indices=1,2,4,7,8 S=45387
+indices=2,3,5,6,7,8 S=46208
+indices=1,4,5,6,7,8 S=46225
+indices=1,2,3,6,9 S=363609
+indices=1,4,8,9 S=403225
+indices=1,2,3,6,7,8,10 S=3674889
+indices=2,3,5,6,7,8,9,10,11 S=43954688
+indices=1,2,4,7,8,10,13 S=6230694987
+indices=1,2,3,7,8,9,10,11,12,13,14,15 S=1401602635449
